@@ -1,5 +1,6 @@
 "use client"
 
+import Link from "next/link"
 import { motion } from "framer-motion"
 import Image from "next/image"
 import { EventPackagesSection } from "@/components/event-packages-section"
@@ -50,7 +51,16 @@ export default function CorporateEventsPage() {
               Corporate Events & Team Building
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto leading-relaxed">
-              Host unforgettable corporate events, team building activities, and tournaments at Pune's premier sports facility
+              Host unforgettable corporate events, team building activities, and tournaments at Pune&apos;s premier
+              sports facility—including{" "}
+              <Link href="/activities/padel" className="underline text-white font-medium">
+                Padel
+              </Link>
+              , BWF Badminton,{" "}
+              <Link href="/activities/batting-lab" className="underline text-white font-medium">
+                cricket nets
+              </Link>
+              , and table tennis combos.
             </p>
           </motion.div>
         </div>

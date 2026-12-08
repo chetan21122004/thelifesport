@@ -21,6 +21,8 @@ import { WhyChooseUsSection } from "@/components/why-choose-us-section"
 import { FamilySportsSection } from "@/components/family-sports-section"
 import { PromotionalBannersSection } from "@/components/promotional-banners-section"
 import { Hero3DScene } from "@/components/Hero3DScene"
+import { ActivityNavImage } from "@/components/activity-nav-image"
+import { BATTING_LAB_NAV_IMAGE, PADEL_NAV_IMAGE } from "@/lib/activity-images"
 
 // AutoplayCarousel Component
 function AutoplayCarousel() {
@@ -79,10 +81,16 @@ function AutoplayCarousel() {
       href: "/activities/dance",
     },
     {
-      title: "Cricket Net and Cricket Net with Bowling Machine",
-      description: "Professional cricket nets with auto bowling machines for practice. Perfect for improving batting techniques with consistent ball delivery and expert coaching support.",
-      image: "/images/cricket-net2.jpg",
-      href: "/activities/cricketNet",
+      title: "The Batting Lab – Solo Cricket Practice Net",
+      description: "Practice without a partner. 30 balls with bowling machine and operator assistance from ₹200. Protective gear included at our Baner facility.",
+      image: BATTING_LAB_NAV_IMAGE,
+      href: "/activities/batting-lab",
+    },
+    {
+      title: "Padel Court in Baner",
+      description: "Pune's international-standard padel court with shock-absorbing turf and tempered glass. Book hourly slots—rackets available at reception.",
+      image: PADEL_NAV_IMAGE,
+      href: "/activities/padel",
     },
     {
       title: "Pickle Ball Courts",
@@ -130,12 +138,10 @@ function AutoplayCarousel() {
                 <div className="absolute inset-0 bg-gradient-to-r from-[#f39318] to-[#FF5500] opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-lg -z-10 blur-sm"></div>
                 <CardHeader className="p-0">
                   <div className="relative h-56 w-full overflow-hidden">
-                    <Image
+                    <ActivityNavImage
                       src={activity.image}
                       alt={activity.title}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
-                      priority={index < 3}
+                      className="transition-transform duration-500 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
 

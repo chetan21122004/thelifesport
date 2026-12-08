@@ -3,8 +3,10 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import Image from "next/image"
+import { ActivityNavImage } from "@/components/activity-nav-image"
 import { ChevronDown, Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { BATTING_LAB_NAV_IMAGE, PADEL_NAV_IMAGE } from "@/lib/activity-images"
 import { motion, AnimatePresence } from "framer-motion"   
 import { usePathname } from "next/navigation"
 
@@ -42,12 +44,20 @@ const activities = [
     href: "/activities/dance"
   },
   {
-    name: "Cricket Net with Bowling Machine",
-    image: "/images/auto_mach.jpg",
-    description: "Professional practice Nets with bowling machine",
-    features: ["Bowling Machine",],
+    name: "The Batting Lab",
+    image: BATTING_LAB_NAV_IMAGE,
+    description: "Solo cricket practice net — Practice Without Partner",
+    features: ["Bowling machine", "30 balls from ₹200", "Operator-assisted"],
     color: "from-red-400 to-rose-600",
-    href: "/activities/cricketNet"
+    href: "/activities/batting-lab"
+  },
+  {
+    name: "Padel Court",
+    image: PADEL_NAV_IMAGE,
+    description: "International-standard padel court in Baner",
+    features: ["Glass-walled court", "Shock-absorbing turf", "Racket rental"],
+    color: "from-cyan-400 to-blue-600",
+    href: "/activities/padel"
   },
   {
     name: "Pickle Ball",
@@ -352,11 +362,9 @@ export function Navbar() {
                                               transition={{ duration: 10, repeat: Infinity, repeatType: "reverse" }}
                                               className="h-full w-full"
                                             >
-                                              <Image
+                                              <ActivityNavImage
                                                 src={activity.image}
                                                 alt={activity.name}
-                                                fill
-                                                className="object-cover"
                                               />
                                             </motion.div>
                                             <div className={`absolute inset-0 opacity-30 bg-gradient-to-tr ${activity.color}`}></div>
@@ -498,11 +506,9 @@ export function Navbar() {
                                     onClick={() => setIsMobileMenuOpen(false)}
                                   >
                                     <div className="relative h-10 w-10 rounded-lg overflow-hidden ring-1 ring-black/5 group-hover:ring-orange-400/50 transition-all">
-                                      <Image
+                                      <ActivityNavImage
                                         src={activity.image}
                                         alt={activity.name}
-                                        fill
-                                        className="object-cover"
                                       />
                                       <div className={`absolute inset-0 opacity-20 bg-gradient-to-br ${activity.color} group-hover:opacity-30 transition-opacity`} />
                                     </div>

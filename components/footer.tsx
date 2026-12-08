@@ -11,7 +11,7 @@ const quickLinks = [
   { name: "TESTIMONIALS", href: "/#testimonials" },
   { name: "MEDIA", href: "/media" },
   { name: "CONTACT", href: "/contact" },
-  { name: "BOOK MY COURT", href: "/book-court" },
+  { name: "BOOK MY COURT", href: "https://booking.thelifesports.in/bookings" },
 ]
 
 const activities = [
@@ -19,7 +19,8 @@ const activities = [
   { name: "Gymnastics Coaching", href: "/activities/gymnastics", popular: true },
   { name: "Table Tennis", href: "/activities/table-tennis", popular: false },
   { name: "Dance Classes", href: "/activities/dance", popular: false },
-  { name: "Net Cricket with Bowling Machine", href: "/activities/cricketNet", popular: true },
+  { name: "The Batting Lab – Solo Cricket Net", href: "/activities/batting-lab", popular: true },
+  { name: "Padel Court – Baner", href: "/activities/padel", popular: true },
   { name: "Pickle Ball Courts", href: "/activities/pickle-ball", popular: true },
   { name: "Mini Pro Turf", href: "/activities/mini-pro-turf", popular: false },
   { name: "Boxing - Fittera Collaboration", href: "/activities/boxing", popular: true },

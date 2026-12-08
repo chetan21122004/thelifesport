@@ -9,6 +9,30 @@ const nextConfig = {
   images: {
     unoptimized: true,
     domains: ['www.thelifesports.in'],
+    remotePatterns: [
+      { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' },
+      { protocol: 'https', hostname: 'images.pexels.com', pathname: '/**' },
+      { protocol: 'https', hostname: 'plus.unsplash.com', pathname: '/**' },
+    ],
+  },
+  async redirects() {
+    return [
+      {
+        source: '/activities/cricketNet',
+        destination: '/activities/batting-lab',
+        permanent: true,
+      },
+      {
+        source: '/solo-cricket-practice-net-bowling-machine',
+        destination: '/activities/batting-lab',
+        permanent: true,
+      },
+      {
+        source: '/padel-court-baner-pune',
+        destination: '/activities/padel',
+        permanent: true,
+      },
+    ]
   },
 }
 

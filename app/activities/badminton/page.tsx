@@ -1123,6 +1123,37 @@ export default function BadmintonCourtPage() {
         </div>
       </section>
 
+      <section className="py-12 px-4 sm:px-6 bg-orange-50 border-y border-orange-100">
+        <div className="container mx-auto max-w-4xl text-center">
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Also at The Life Sports, Baner</h2>
+          <p className="text-gray-600 mb-6">
+            Try our new{" "}
+            <Link href="/activities/padel" className="text-[#FF5500] font-semibold underline">
+              international Padel court
+            </Link>{" "}
+            or solo{" "}
+            <Link href="/activities/batting-lab" className="text-[#FF5500] font-semibold underline">
+              The Batting Lab
+            </Link>{" "}
+            cricket net with bowling machine—no partner needed.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/activities/padel">
+              <Button variant="outline" className="border-[#f39318] text-[#FF5500]">
+                Book Padel
+                <ArrowRight className="w-4 h-4 ml-2" />
+              </Button>
+            </Link>
+            <Link href="/activities/batting-lab">
+              <Button className="bg-gradient-to-r from-[#f39318] to-[#FF5500]">
+                The Batting Lab
+                <ArrowRight className="w-4 h-4 ml-2" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-gray-900 text-white">
         <div className="container mx-auto max-w-4xl text-center">
