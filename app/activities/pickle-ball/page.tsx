@@ -307,7 +307,7 @@ export default function PickleBallPage() {
                 </thead>
                 <tbody className="divide-y divide-gray-200">
                   <tr className="hover:bg-orange-50 transition-colors">
-                    <td className="px-6 py-4 font-medium text-gray-900">06:00 AM – 06:55 AM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">06:00 AM - 06:55 AM</td>
                     <td className="px-6 py-4 text-gray-600">
                       Monday to Sunday
                       <Badge className="ml-2 bg-orange-100 text-orange-700 border-orange-300">Happy Hour</Badge>
@@ -317,14 +317,14 @@ export default function PickleBallPage() {
                     </td>
                   </tr>
                   <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
-                    <td className="px-6 py-4 font-medium text-gray-900">07:00 AM – 08:55 AM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">07:00 AM - 08:55 AM</td>
                     <td className="px-6 py-4 text-gray-600">Monday to Friday</td>
                     <td className="px-6 py-4 text-right">
                       <span className="text-2xl font-bold text-[#FF5500]">₹560 (including GST)</span>
                     </td>
                   </tr>
                   <tr className="hover:bg-orange-50 transition-colors">
-                    <td className="px-6 py-4 font-medium text-gray-900">09:00 AM – 04:55 PM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">09:00 AM - 04:55 PM</td>
                     <td className="px-6 py-4 text-gray-600">
                       Monday to Friday
                       <Badge className="ml-2 bg-orange-100 text-orange-700 border-orange-300">Happy Hour</Badge>
@@ -334,21 +334,21 @@ export default function PickleBallPage() {
                     </td>
                   </tr>
                   <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
-                    <td className="px-6 py-4 font-medium text-gray-900">05:00 PM – 11:55 PM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">05:00 PM - 11:55 PM</td>
                     <td className="px-6 py-4 text-gray-600">Monday to Friday</td>
                     <td className="px-6 py-4 text-right">
                       <span className="text-2xl font-bold text-[#FF5500]">₹560 (including GST)</span>
                     </td>
                   </tr>
                   <tr className="hover:bg-orange-50 transition-colors">
-                    <td className="px-6 py-4 font-medium text-gray-900">07:00 AM – 11:55 AM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">07:00 AM - 11:55 AM</td>
                     <td className="px-6 py-4 text-gray-600">Saturday to Sunday</td>
                     <td className="px-6 py-4 text-right">
                       <span className="text-2xl font-bold text-[#FF5500]">₹560 (including GST)</span>
                     </td>
                   </tr>
                   <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
-                    <td className="px-6 py-4 font-medium text-gray-900">12:00 PM – 03:55 PM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">12:00 PM - 03:55 PM</td>
                     <td className="px-6 py-4 text-gray-600">
                       Saturday to Sunday
                       <Badge className="ml-2 bg-orange-100 text-orange-700 border-orange-300">Happy Hour</Badge>
@@ -358,7 +358,7 @@ export default function PickleBallPage() {
                     </td>
                   </tr>
                   <tr className="hover:bg-orange-50 transition-colors">
-                    <td className="px-6 py-4 font-medium text-gray-900">04:00 PM – 11:55 PM</td>
+                    <td className="px-6 py-4 font-medium text-gray-900">04:00 PM - 11:55 PM</td>
                     <td className="px-6 py-4 text-gray-600">Saturday to Sunday</td>
                     <td className="px-6 py-4 text-right">
                       <span className="text-2xl font-bold text-[#FF5500]">₹560 (including GST)</span>

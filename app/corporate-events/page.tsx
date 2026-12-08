@@ -52,7 +52,7 @@ export default function CorporateEventsPage() {
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto leading-relaxed">
               Host unforgettable corporate events, team building activities, and tournaments at Pune&apos;s premier
-              sports facility—including{" "}
+              sports facility-including{" "}
               <Link href="/activities/padel" className="underline text-white font-medium">
                 Padel
               </Link>

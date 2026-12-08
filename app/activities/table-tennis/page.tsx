@@ -503,7 +503,7 @@ const TableTennisPage = () => {
               </div>
               <div className="bg-white p-6 sm:p-8 md:p-12 rounded-2xl shadow-xl relative z-10 ring-2 ring-[#f39318]/10">
                 <blockquote className="text-base sm:text-lg md:text-xl text-gray-700 italic leading-relaxed mb-6 sm:mb-8">
-                  The Life Sports is a very vibrant and active place with a friendly atmosphere. The booking process is seamless and the facilities are excellent. It was great knowing Mr. Ganesh Nimhan – The Founder of The Life Sports. His dedication towards sports and health for the society is a very commendable factor.
+                  The Life Sports is a very vibrant and active place with a friendly atmosphere. The booking process is seamless and the facilities are excellent. It was great knowing Mr. Ganesh Nimhan - The Founder of The Life Sports. His dedication towards sports and health for the society is a very commendable factor.
                 </blockquote>
                 <div className="flex items-center">
                   <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center text-white font-bold text-xl sm:text-2xl">

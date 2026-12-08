@@ -5,7 +5,7 @@ import { faqPageJsonLd, sportsActivityLocationJsonLd } from "@/lib/seo-schema"
 const PATH = "/activities/batting-lab"
 
 export const metadata = {
-  title: "The Batting Lab – Solo Cricket Practice Net | Practice Without Partner",
+  title: "The Batting Lab - Solo Cricket Practice Net | Practice Without Partner",
   description:
     "Practice cricket batting solo with a bowling machine in Pune. 30 balls for ₹200 with full protective gear & dedicated operator. Book your slot today.",
   alternates: {
@@ -32,7 +32,7 @@ const BATTING_LAB_FAQS = [
   {
     question: "Do I need to bring my own cricket kit?",
     answer:
-      "You don't need a full kit to start. Basic protective gear and common bats are provided for paid sessions. Wear an ab-guard—bring your own or purchase a new one at the counter—and wear flat rubber-soled shoes.",
+      "You don't need a full kit to start. Basic protective gear and common bats are provided for paid sessions. Wear an ab-guard-bring your own or purchase a new one at the counter-and wear flat rubber-soled shoes.",
   },
   {
     question: "Is this suitable for beginners as well as regular players?",
@@ -44,7 +44,7 @@ const BATTING_LAB_FAQS = [
 export default function BattingLabLayout({ children }: { children: React.ReactNode }) {
   const schema = [
     sportsActivityLocationJsonLd(
-      "The Batting Lab – Solo Cricket Practice Net",
+      "The Batting Lab - Solo Cricket Practice Net",
       "Solo cricket batting practice with bowling machine and operator assistance in Baner, Pune.",
       PATH
     ),

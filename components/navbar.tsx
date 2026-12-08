@@ -46,7 +46,7 @@ const activities = [
   {
     name: "The Batting Lab",
     image: BATTING_LAB_NAV_IMAGE,
-    description: "Solo cricket practice net — Practice Without Partner",
+    description: "Solo cricket practice net - Practice Without Partner",
     features: ["Bowling machine", "30 balls from ₹200", "Operator-assisted"],
     color: "from-red-400 to-rose-600",
     href: "/activities/batting-lab"

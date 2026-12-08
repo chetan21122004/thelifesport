@@ -81,14 +81,14 @@ function AutoplayCarousel() {
       href: "/activities/dance",
     },
     {
-      title: "The Batting Lab – Solo Cricket Practice Net",
+      title: "The Batting Lab - Solo Cricket Practice Net",
       description: "Practice without a partner. 30 balls with bowling machine and operator assistance from ₹200. Protective gear included at our Baner facility.",
       image: BATTING_LAB_NAV_IMAGE,
       href: "/activities/batting-lab",
     },
     {
       title: "Padel Court in Baner",
-      description: "Pune's international-standard padel court with shock-absorbing turf and tempered glass. Book hourly slots—rackets available at reception.",
+      description: "Pune's international-standard padel court with shock-absorbing turf and tempered glass. Book hourly slots-rackets available at reception.",
       image: PADEL_NAV_IMAGE,
       href: "/activities/padel",
     },
@@ -805,7 +805,7 @@ export default function HomePage() {
                   variants={fadeInUp}
                 >
                   <p className="leading-relaxed">
-                    Established in 2006, Life Sports has been at the forefront of sports excellence in Pune, Maharashtra for over 20 years. Our commitment goes beyond training – we're dedicated to making India a sporting nation, one athlete at a time.
+                    Established in 2006, Life Sports has been at the forefront of sports excellence in Pune, Maharashtra for over 20 years. Our commitment goes beyond training - we're dedicated to making India a sporting nation, one athlete at a time.
                   </p>
                   <p className="leading-relaxed">
                     We provide a comprehensive sports environment where both children and adults can enhance their physical abilities and mental fortitude. Our state-of-the-art facilities and expert coaching create the perfect platform for athletic development.

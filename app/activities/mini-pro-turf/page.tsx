@@ -454,14 +454,14 @@ export default function MiniProTurfPage() {
                   <tbody className="divide-y divide-gray-200">
                     <tr className="hover:bg-orange-50 transition-colors">
                       <td className="px-6 py-4 text-gray-700 text-sm sm:text-base">Monday to Sunday</td>
-                      <td className="px-6 py-4 text-gray-700 text-sm sm:text-base">06:00 AM – 06:00 PM</td>
+                      <td className="px-6 py-4 text-gray-700 text-sm sm:text-base">06:00 AM - 06:00 PM</td>
                       <td className="px-6 py-4 text-right text-sm sm:text-base font-bold text-[#f39318]">
                         ₹350 (including GST)
                       </td>
                     </tr>
                     <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
                       <td className="px-6 py-4 text-gray-700 text-sm sm:text-base">Monday to Sunday</td>
-                      <td className="px-6 py-4 text-gray-700 text-sm sm:text-base">06:00 PM – 12:00 AM</td>
+                      <td className="px-6 py-4 text-gray-700 text-sm sm:text-base">06:00 PM - 12:00 AM</td>
                       <td className="px-6 py-4 text-right text-sm sm:text-base font-bold text-[#f39318]">
                         ₹500 (including GST)
                       </td>

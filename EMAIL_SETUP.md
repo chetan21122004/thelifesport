@@ -1,10 +1,10 @@
-Here is your FULL, DETAILED, PROFESSIONAL WEBSITE AUDIT REPORT for The Life Sports Academy — structured exactly like a real UI/UX, branding & conversion audit done by a senior designer.
+Here is your FULL, DETAILED, PROFESSIONAL WEBSITE AUDIT REPORT for The Life Sports Academy - structured exactly like a real UI/UX, branding & conversion audit done by a senior designer.
 
-No tools used — this is based on your live website: https://thelifesport.vercel.app
+No tools used - this is based on your live website: https://thelifesport.vercel.app
 
 ⸻
 
-✅ THE LIFE SPORTS — FULL WEBSITE AUDIT REPORT
+✅ THE LIFE SPORTS - FULL WEBSITE AUDIT REPORT
 
 (UI/UX • Branding • Conversion • Mobile • SEO • Content • Technical)
 Prepared as per premium agency standards.
@@ -83,7 +83,7 @@ with images of parent/kid groups.
 
 HOME
 
-⭐ Needs a modern revamp — hero, testimonials, activities, CTA placement.
+⭐ Needs a modern revamp - hero, testimonials, activities, CTA placement.
 
 ABOUT US
 
@@ -220,7 +220,7 @@ Fix:
 	•	Add Blog Section
 	•	Articles like:
 “Best Badminton Courts in Baner”
-“Pickleball in Pune – Complete Guide”
+“Pickleball in Pune - Complete Guide”
 “Sports Coaching for Kids in Pune”
 
 This will bring organic traffic.
@@ -257,8 +257,8 @@ But they are not shown properly.
 Fix:
 
 Add banners on homepage:
-	•	“Get 5% OFF – Post Google Review”
-	•	“Family Badminton Coaching – Kids + Adults Together”
+	•	“Get 5% OFF - Post Google Review”
+	•	“Family Badminton Coaching - Kids + Adults Together”
 	•	“Corporate Events & Tournaments Available”
 	•	“Premium Digital LED Advertising at The Life Sports”
 

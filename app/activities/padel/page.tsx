@@ -26,19 +26,19 @@ const corporateWhatsApp = whatsAppUrl(
 const pricingRows = [
   {
     slot: "Morning & Daytime (Off-Peak)",
-    days: "Mon – Fri (6:00 AM – 4:00 PM)",
+    days: "Mon - Fri (6:00 AM - 4:00 PM)",
     court: "₹1,200 / hr",
     perPlayer: "₹300 / player",
   },
   {
     slot: "Evening Prime Time",
-    days: "Mon – Fri (4:00 PM – 11:00 PM)",
+    days: "Mon - Fri (4:00 PM - 11:00 PM)",
     court: "₹1,800 / hr",
     perPlayer: "₹450 / player",
   },
   {
     slot: "Weekend & Public Holidays",
-    days: "Sat – Sun (All Day)",
+    days: "Sat - Sun (All Day)",
     court: "₹2,000 / hr",
     perPlayer: "₹500 / player",
   },
@@ -51,7 +51,7 @@ const pricingRows = [
 ]
 
 const etiquette = [
-  "Non-marking footwear mandatory—clean court or sports shoes only; studs and barefoot play are not permitted.",
+  "Non-marking footwear mandatory-clean court or sports shoes only; studs and barefoot play are not permitted.",
   "Maximum 4 players on court per booking; spectators can watch from the courtside lounge.",
   "Avoid leaning, jumping against, or striking tempered glass walls and mesh with your racket.",
   "Free rescheduling up to 12 hours before your slot. Cancellations within 12 hours are non-refundable unless weather makes play unsafe.",
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: "Do you host corporate tournaments and group bookings?",
-    a: "Yes—custom corporate evenings, team-building tournaments, and multi-sport combos with Badminton, Cricket Nets, and Table Tennis.",
+    a: "Yes-custom corporate evenings, team-building tournaments, and multi-sport combos with Badminton, Cricket Nets, and Table Tennis.",
   },
 ]
 
@@ -185,7 +185,7 @@ export default function PadelPage() {
               },
               {
                 title: "Easy Online Booking",
-                text: "Reserve 60- or 90-minute slots online in under 30 seconds—prime evening and weekend times fill fast.",
+                text: "Reserve 60- or 90-minute slots online in under 30 seconds-prime evening and weekend times fill fast.",
               },
             ].map((item) => (
               <Card key={item.title} className="border-2 hover:border-[#f39318]/40 transition-colors">
@@ -211,9 +211,9 @@ export default function PadelPage() {
             </p>
             <ul className="space-y-4">
               {[
-                "Always doubles (2 vs 2) on a court roughly one-third the size of tennis—fast, tactical rallies.",
+                "Always doubles (2 vs 2) on a court roughly one-third the size of tennis-fast, tactical rallies.",
                 "Play off the glass: the ball must bounce once on your side; you can use the walls after the bounce.",
-                "Underhand serves & tennis scoring (15, 30, 40, Game)—most players rally within five minutes.",
+                "Underhand serves & tennis scoring (15, 30, 40, Game)-most players rally within five minutes.",
               ].map((line) => (
                 <li key={line} className="flex gap-3">
                   <CheckCircle className="w-5 h-5 text-[#f39318] shrink-0 mt-0.5" />
@@ -232,7 +232,7 @@ export default function PadelPage() {
                 <Link href="/activities/batting-lab" className="text-[#FF5500] font-semibold underline">
                   The Batting Lab
                 </Link>
-                —solo cricket practice net with bowling machine, no partner needed.
+                -solo cricket practice net with bowling machine, no partner needed.
               </p>
               <Link href="/activities/batting-lab">
                 <Button className="bg-gradient-to-r from-[#f39318] to-[#FF5500]">

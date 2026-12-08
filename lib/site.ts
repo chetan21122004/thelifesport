@@ -20,7 +20,7 @@ export const SITE_LOCATION = {
   phone: "+919767755977",
   phoneDisplay: "+91 97677 55977",
   email: "thelifesports77@gmail.com",
-  hoursDisplay: "Daily 6:00 AM – 11:00 PM",
+  hoursDisplay: "Daily 6:00 AM - 11:00 PM",
   openingHours: ["Mo-Su 06:00-23:00"],
   url: "https://www.thelifesports.in",
 }

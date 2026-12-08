@@ -85,7 +85,7 @@ export default function AboutPage() {
                 Building Champions for Life
               </h2>
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-8">
-                Established in 2006, The Life Sports has been at the forefront of sports excellence in Pune, Maharashtra for over 20 years. Our commitment goes beyond training – we're dedicated to making India a sporting nation, one athlete at a time.
+                Established in 2006, The Life Sports has been at the forefront of sports excellence in Pune, Maharashtra for over 20 years. Our commitment goes beyond training - we're dedicated to making India a sporting nation, one athlete at a time.
               </p>
               <p className="text-base md:text-lg text-gray-600 leading-relaxed">
                 We provide a comprehensive sports environment where both children and adults can enhance their physical abilities and mental fortitude. Our state-of-the-art facilities and expert coaching create the perfect platform for athletic development.

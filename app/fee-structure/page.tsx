@@ -48,21 +48,21 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "Mon to Fri",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "5310",
           type: "regular",
           unit: "5 Days/Week (including GST)",
         },
         {
           schedule: "Mon, Wed, Fri",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "3540",
           type: "regular",
           unit: "3 Days/Week (including GST)",
         },
         {
           schedule: "Tue, Thu",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "2360",
           type: "budget",
           unit: "2 Days/Week (including GST)",
@@ -75,14 +75,14 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "Mon to Fri",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "6490",
           type: "regular",
           unit: "5 Days/Week (including GST)",
         },
         {
           schedule: "Mon, Wed, Fri",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "4720",
           type: "regular",
           unit: "3 Days/Week (including GST)",
@@ -95,7 +95,7 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "Mon to Sat",
-          timings: ["4:00 PM – 5:30 PM", "5:00 PM – 6:30 PM"],
+          timings: ["4:00 PM - 5:30 PM", "5:00 PM - 6:30 PM"],
           rate: "7670",
           type: "prime",
           unit: "6 Days/Week (including GST)",
@@ -109,7 +109,7 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "6 Days a Week",
-          timings: ["4:00 PM – 5:30 PM", "5:00 PM – 6:30 PM"],
+          timings: ["4:00 PM - 5:30 PM", "5:00 PM - 6:30 PM"],
           rate: "8260",
           type: "prime",
           unit: "6 Days/Week (including GST)",
@@ -117,7 +117,7 @@ export default function FeeStructure() {
         },
         {
           schedule: "Tue, Thu, Sat",
-          timings: ["4:00 PM – 5:30 PM", "5:00 PM – 6:30 PM"],
+          timings: ["4:00 PM - 5:30 PM", "5:00 PM - 6:30 PM"],
           rate: "5310",
           type: "regular",
           unit: "3 Days/Week (including GST)",
@@ -130,14 +130,14 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "Mon to Fri",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "6490",
           type: "regular",
           unit: "5 Days/Week (including GST)",
         },
         {
           schedule: "Mon, Wed, Fri",
-          timings: ["5:00 PM – 8:00 PM"],
+          timings: ["5:00 PM - 8:00 PM"],
           rate: "4130",
           type: "regular",
           unit: "3 Days/Week (including GST)",
@@ -150,7 +150,7 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "Mon, Wed, Fri",
-          timings: ["5:00 PM – 6:00 PM", "6:00 PM – 7:00 PM"],
+          timings: ["5:00 PM - 6:00 PM", "6:00 PM - 7:00 PM"],
           rate: "3186",
           type: "regular",
           unit: "12 Sessions (including GST)",
@@ -158,7 +158,7 @@ export default function FeeStructure() {
         },
         {
           schedule: "Tue, Thu",
-          timings: ["5:00 PM – 6:00 PM", "6:00 PM – 7:00 PM"],
+          timings: ["5:00 PM - 6:00 PM", "6:00 PM - 7:00 PM"],
           rate: "2124",
           type: "budget",
           unit: "8 Sessions (including GST)",
@@ -166,7 +166,7 @@ export default function FeeStructure() {
         },
         {
           schedule: "Mon to Fri",
-          timings: ["5:00 PM – 6:00 PM", "6:00 PM – 7:00 PM"],
+          timings: ["5:00 PM - 6:00 PM", "6:00 PM - 7:00 PM"],
           rate: "5310",
           type: "prime",
           unit: "20 Sessions (including GST)",
@@ -180,7 +180,7 @@ export default function FeeStructure() {
       packages: [
         {
           schedule: "Monday to Sunday",
-          timings: ["06:00 AM – 06:55 AM"],
+          timings: ["06:00 AM - 06:55 AM"],
           rate: "354",
           type: "happy-hour",
           unit: "Happy Hour (including GST)",
@@ -188,14 +188,14 @@ export default function FeeStructure() {
         },
         {
           schedule: "Monday to Friday",
-          timings: ["07:00 AM – 08:55 AM"],
+          timings: ["07:00 AM - 08:55 AM"],
           rate: "560",
           type: "regular",
           unit: "Per session (including GST)",
         },
         {
           schedule: "Monday to Friday",
-          timings: ["09:00 AM – 04:55 PM"],
+          timings: ["09:00 AM - 04:55 PM"],
           rate: "354",
           type: "happy-hour",
           unit: "Happy Hour (including GST)",
@@ -203,21 +203,21 @@ export default function FeeStructure() {
         },
         {
           schedule: "Monday to Friday",
-          timings: ["05:00 PM – 11:55 PM"],
+          timings: ["05:00 PM - 11:55 PM"],
           rate: "560",
           type: "regular",
           unit: "Per session (including GST)",
         },
         {
           schedule: "Saturday to Sunday",
-          timings: ["07:00 AM – 11:55 AM"],
+          timings: ["07:00 AM - 11:55 AM"],
           rate: "560",
           type: "regular",
           unit: "Per session (including GST)",
         },
         {
           schedule: "Saturday to Sunday",
-          timings: ["12:00 PM – 03:55 PM"],
+          timings: ["12:00 PM - 03:55 PM"],
           rate: "354",
           type: "happy-hour",
           unit: "Happy Hour (including GST)",
@@ -225,7 +225,7 @@ export default function FeeStructure() {
         },
         {
           schedule: "Saturday to Sunday",
-          timings: ["04:00 PM – 11:55 PM"],
+          timings: ["04:00 PM - 11:55 PM"],
           rate: "560",
           type: "regular",
           unit: "Per session (including GST)",
@@ -376,7 +376,7 @@ export default function FeeStructure() {
               <div className="space-y-2 text-blue-800">
                 <div className="flex items-start space-x-2">
                   <span className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></span>
-                  <p>Badminton Trial Session: ₹354 (Including GST) — Paid</p>
+                  <p>Badminton Trial Session: ₹354 (Including GST) - Paid</p>
                 </div>
                 <div className="flex items-start space-x-2">
                   <span className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></span>

@@ -282,7 +282,7 @@ export default function GymnasticsPage() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-[#f39318] to-[#FF5500] bg-clip-text text-transparent">
-              Gymnastics Coaching – Batch Details
+              Gymnastics Coaching - Batch Details
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Choose the batch that fits your schedule and training goals
@@ -313,7 +313,7 @@ export default function GymnasticsPage() {
                     <span className="font-semibold">Timings:</span>
                   </div>
                   <div className="ml-6">
-                    <p className="text-gray-600">5:00 PM – 6:00 PM / 6:00 PM – 7:00 PM</p>
+                    <p className="text-gray-600">5:00 PM - 6:00 PM / 6:00 PM - 7:00 PM</p>
                   </div>
                 </div>
                 <div className="border-t border-gray-200 pt-6 flex-1 flex flex-col">
@@ -358,7 +358,7 @@ export default function GymnasticsPage() {
                     <span className="font-semibold">Timings:</span>
                   </div>
                   <div className="ml-6">
-                    <p className="text-gray-600">5:00 PM – 6:00 PM / 6:00 PM – 7:00 PM</p>
+                    <p className="text-gray-600">5:00 PM - 6:00 PM / 6:00 PM - 7:00 PM</p>
                   </div>
                 </div>
                 <div className="border-t border-gray-200 pt-6 flex-1 flex flex-col">
@@ -406,7 +406,7 @@ export default function GymnasticsPage() {
                     <span className="font-semibold">Timings:</span>
                   </div>
                   <div className="ml-6">
-                    <p className="text-gray-600">5:00 PM – 6:00 PM / 6:00 PM – 7:00 PM</p>
+                    <p className="text-gray-600">5:00 PM - 6:00 PM / 6:00 PM - 7:00 PM</p>
                   </div>
                 </div>
                 <div className="border-t border-gray-200 pt-6 flex-1 flex flex-col">

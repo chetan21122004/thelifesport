@@ -26,7 +26,7 @@ import { CoachInfoCard } from "@/components/coach-info-card"
 import { LearningOutcomesSection } from "@/components/learning-outcomes-section"
 import { PricingScheduleTable } from "@/components/pricing-schedule-table"
 import { SkillLevelBadges } from "@/components/skill-level-badges"
-import { BadmintonCoachesSection } from "@/components/badminton-coaches-section"
+import { BadmintonCoachingPricing } from "@/components/badminton-coaching-pricing"
 
 export default function BadmintonCourtPage() {
   return (
@@ -365,211 +365,9 @@ export default function BadmintonCourtPage() {
             </div>
           </div>
 
-          {/* Coaching Programs Pricing */}
-          <div className="mt-12 sm:mt-16">
-            <h3 className="text-2xl sm:text-3xl font-bold text-center text-gray-900 mb-8 sm:mb-12">
-              Badminton Coaching Programs
-              <span className="bg-gradient-to-r from-[#f39318] to-[#FF5500] bg-clip-text text-transparent"> & Pricing</span>
-            </h3>
-
-            <div className="space-y-8 sm:space-y-12">
-              {/* Beginner Program */}
-              <Card className="border-0 shadow-xl hover:shadow-2xl transition-shadow">
-                <CardHeader className="bg-gradient-to-r from-[#f39318]/10 to-[#FF5500]/10">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center">
-                      <Users className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <CardTitle className="text-2xl text-gray-900">Beginner</CardTitle>
-                      <p className="text-gray-600 mt-1">Coaching Time: 5:00 PM – 8:00 PM</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="pt-6">
-                  <div className="overflow-x-auto">
-                    <table className="w-full">
-                      <thead>
-                        <tr className="border-b border-gray-200">
-                          <th className="text-left py-3 px-4 font-semibold text-gray-700">Days per Week</th>
-                          <th className="text-right py-3 px-4 font-semibold text-gray-700">Fees (including GST)</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-gray-100">
-                        <tr className="hover:bg-orange-50">
-                          <td className="py-3 px-4">5 Days a Week (Mon – Fri)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹5,310/-</td>
-                        </tr>
-                        <tr className="hover:bg-orange-50 bg-gray-50">
-                          <td className="py-3 px-4">3 Days a Week (Mon, Wed, Fri)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹3,540/-</td>
-                        </tr>
-                        <tr className="hover:bg-orange-50">
-                          <td className="py-3 px-4">2 Days a Week (Tue, Thu)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹2,360/-</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </CardContent>
-              </Card>
-
-              {/* Basic Program */}
-              <Card className="border-0 shadow-xl hover:shadow-2xl transition-shadow">
-                <CardHeader className="bg-gradient-to-r from-[#f39318]/10 to-[#FF5500]/10">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center">
-                      <Target className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <CardTitle className="text-2xl text-gray-900">Basic</CardTitle>
-                      <p className="text-gray-600 mt-1">Coaching Time: 5:00 PM – 8:00 PM</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="pt-6">
-                  <div className="overflow-x-auto">
-                    <table className="w-full">
-                      <thead>
-                        <tr className="border-b border-gray-200">
-                          <th className="text-left py-3 px-4 font-semibold text-gray-700">Days per Week</th>
-                          <th className="text-right py-3 px-4 font-semibold text-gray-700">Fees (including GST)</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-gray-100">
-                        <tr className="hover:bg-orange-50">
-                          <td className="py-3 px-4">5 Days a Week (Mon – Fri)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹6,490/-</td>
-                        </tr>
-                        <tr className="hover:bg-orange-50 bg-gray-50">
-                          <td className="py-3 px-4">3 Days a Week (Mon, Wed, Fri)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹4,720/-</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </CardContent>
-              </Card>
-
-              {/* Higher Basic Program */}
-              <Card className="border-0 shadow-xl hover:shadow-2xl transition-shadow">
-                <CardHeader className="bg-gradient-to-r from-[#f39318]/10 to-[#FF5500]/10">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center">
-                      <Award className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <CardTitle className="text-2xl text-gray-900">Higher Basic</CardTitle>
-                      <p className="text-gray-600 mt-1">6 Days a Week (Monday to Saturday)</p>
-                      <p className="text-gray-600">Coaching Time: 4:00 PM – 5:30 PM / 5:00 PM – 6:30 PM</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="pt-6">
-                  <div className="text-center py-4">
-                    <div className="text-3xl font-bold text-[#f39318] mb-2">₹7,670/-</div>
-                    <p className="text-gray-600">(including GST)</p>
-                  </div>
-                </CardContent>
-              </Card>
-
-              {/* Intermediate Program */}
-              <Card className="border-0 shadow-xl hover:shadow-2xl transition-shadow">
-                <CardHeader className="bg-gradient-to-r from-[#f39318]/10 to-[#FF5500]/10">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center">
-                      <Trophy className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <CardTitle className="text-2xl text-gray-900">Intermediate</CardTitle>
-                      <p className="text-gray-600 mt-1">Coaching Time: 4:00 PM – 5:30 PM / 5:00 PM – 6:30 PM</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="pt-6">
-                  <div className="overflow-x-auto">
-                    <table className="w-full">
-                      <thead>
-                        <tr className="border-b border-gray-200">
-                          <th className="text-left py-3 px-4 font-semibold text-gray-700">Days per Week</th>
-                          <th className="text-right py-3 px-4 font-semibold text-gray-700">Fees (including GST)</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-gray-100">
-                        <tr className="hover:bg-orange-50">
-                          <td className="py-3 px-4">6 Days a Week</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹8,260/-</td>
-                        </tr>
-                        <tr className="hover:bg-orange-50 bg-gray-50">
-                          <td className="py-3 px-4">3 Days a Week (Tue, Thu, Sat)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹5,310/-</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </CardContent>
-              </Card>
-
-              {/* Corporate Program */}
-              <Card className="border-0 shadow-xl hover:shadow-2xl transition-shadow">
-                <CardHeader className="bg-gradient-to-r from-[#f39318]/10 to-[#FF5500]/10">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center">
-                      <Users className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <CardTitle className="text-2xl text-gray-900">Corporate</CardTitle>
-                      <p className="text-gray-600 mt-1">Coaching Time: 5:00 PM – 8:00 PM</p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent className="pt-6">
-                  <div className="overflow-x-auto">
-                    <table className="w-full">
-                      <thead>
-                        <tr className="border-b border-gray-200">
-                          <th className="text-left py-3 px-4 font-semibold text-gray-700">Days per Week</th>
-                          <th className="text-right py-3 px-4 font-semibold text-gray-700">Fees (including GST)</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-gray-100">
-                        <tr className="hover:bg-orange-50">
-                          <td className="py-3 px-4">5 Days a Week (Mon – Fri)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹6,490/-</td>
-                        </tr>
-                        <tr className="hover:bg-orange-50 bg-gray-50">
-                          <td className="py-3 px-4">3 Days a Week (Mon, Wed, Fri)</td>
-                          <td className="py-3 px-4 text-right font-bold text-[#f39318]">₹4,130/-</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                  <div className="mt-4 pt-4 border-t border-gray-200">
-                    <p className="text-sm text-gray-600">
-                      <strong>Note:</strong> Feather Shuttle: ₹1,000/- extra
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-
-            <div className="mt-8 text-center">
-              <Link href="/contact">
-                <Button
-                  size="lg"
-                  className="bg-gradient-to-r from-[#f39318] to-[#FF5500] hover:from-[#e8840f] hover:to-[#e54d00] text-lg px-10 py-6"
-                >
-                  <Phone className="w-6 h-6 mr-3" />
-                  Enquire About Coaching
-                </Button>
-              </Link>
-            </div>
-          </div>
+          <BadmintonCoachingPricing />
         </div>
       </section>
-
-      {/* Coaches Section */}
-      <BadmintonCoachesSection />
 
       {/* BWF Approved Flooring Section */}
       <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-gray-900 text-white">
@@ -687,43 +485,43 @@ export default function BadmintonCourtPage() {
                     </thead>
                     <tbody className="divide-y divide-gray-200">
                       <tr className="hover:bg-orange-50 transition-colors">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">06:00 AM – 06:55 AM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">06:00 AM - 06:55 AM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4">
                           <Badge className="bg-orange-100 text-orange-700 text-xs sm:text-sm">Monday to Sunday (Happy Hour)</Badge>
                         </td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹354 (including GST)</td>
                       </tr>
                       <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">07:00 AM – 08:55 AM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">07:00 AM - 08:55 AM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base">Monday to Friday</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹560 (including GST)</td>
                       </tr>
                       <tr className="hover:bg-orange-50 transition-colors">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">09:00 AM – 04:55 PM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">09:00 AM - 04:55 PM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4">
                           <Badge className="bg-orange-100 text-orange-700 text-xs sm:text-sm">Monday to Friday (Happy Hour)</Badge>
                         </td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹354 (including GST)</td>
                       </tr>
                       <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">05:00 PM – 11:55 PM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">05:00 PM - 11:55 PM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base">Monday to Friday</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹560 (including GST)</td>
                       </tr>
                       <tr className="hover:bg-orange-50 transition-colors">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">07:00 AM – 11:55 AM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">07:00 AM - 11:55 AM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base">Saturday to Sunday</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹560 (including GST)</td>
                       </tr>
                       <tr className="hover:bg-orange-50 transition-colors bg-gray-50">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">12:00 PM – 03:55 PM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">12:00 PM - 03:55 PM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4">
                           <Badge className="bg-orange-100 text-orange-700 text-xs sm:text-sm">Saturday to Sunday (Happy Hour)</Badge>
                         </td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹354 (including GST)</td>
                       </tr>
                       <tr className="hover:bg-orange-50 transition-colors">
-                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">04:00 PM – 11:55 PM</td>
+                        <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base font-medium">04:00 PM - 11:55 PM</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm sm:text-base">Saturday to Sunday</td>
                         <td className="px-4 sm:px-6 py-3 sm:py-4 text-center text-sm sm:text-base font-bold text-[#f39318]">₹560 (including GST)</td>
                       </tr>
@@ -1135,7 +933,7 @@ export default function BadmintonCourtPage() {
             <Link href="/activities/batting-lab" className="text-[#FF5500] font-semibold underline">
               The Batting Lab
             </Link>{" "}
-            cricket net with bowling machine—no partner needed.
+            cricket net with bowling machine-no partner needed.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/activities/padel">

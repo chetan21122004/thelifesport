@@ -38,7 +38,7 @@ const sessionSteps = [
   {
     step: "2. Speed & Ball Setup",
     detail:
-      "Tell our operator your preferred pace, ball type, and line/length—or pick a match-style sequence. Only trained staff operate the machine.",
+      "Tell our operator your preferred pace, ball type, and line/length-or pick a match-style sequence. Only trained staff operate the machine.",
     time: "~2 mins",
   },
   {
@@ -57,15 +57,15 @@ const sessionSteps = [
 
 const pricingRows = [
   {
-    name: "Opening Offer — 1st Over Free (6 Balls)",
+    name: "Opening Offer - 1st Over Free (6 Balls)",
     price: "₹0",
-    note: "First-time visitors, Mon–Fri 10:00 AM – 4:00 PM; one per mobile number",
+    note: "First-time visitors, Mon–Fri 10:00 AM - 4:00 PM; one per mobile number",
     highlight: true,
   },
   {
     name: "Off-Peak Happy Hour (30 Balls / 5 Overs)",
     price: "₹150",
-    note: "Mon–Fri, 10:00 AM – 4:00 PM",
+    note: "Mon–Fri, 10:00 AM - 4:00 PM",
   },
   {
     name: "Solo Express (30 Balls / 5 Overs)",
@@ -85,10 +85,10 @@ const pricingRows = [
   {
     name: "Monthly Solo Pass (300 Balls / 10 × 30-Ball Credits)",
     price: "₹1,500",
-    note: "Valid 45 days—ideal for consistent weekly practice",
+    note: "Valid 45 days-ideal for consistent weekly practice",
   },
   {
-    name: "Optional Add-On — Video Clip",
+    name: "Optional Add-On - Video Clip",
     price: "+₹50",
     note: "Shareable clip of your session sent to WhatsApp",
   },
@@ -109,7 +109,7 @@ const faqs = [
   },
   {
     q: "Do I need to bring my own cricket kit?",
-    a: "You don't need a full kit to start. Basic protective gear and common bats are provided for paid sessions. Wear an ab-guard—bring your own or purchase at the counter—and flat rubber-soled sports shoes.",
+    a: "You don't need a full kit to start. Basic protective gear and common bats are provided for paid sessions. Wear an ab-guard-bring your own or purchase at the counter-and flat rubber-soled sports shoes.",
   },
   {
     q: "Is this suitable for beginners as well as regular players?",
@@ -234,7 +234,7 @@ export default function BattingLabPage() {
               How a 30-Ball Solo Session Works
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Fast, structured, and safe—you spend your energy batting, not managing equipment.
+              Fast, structured, and safe-you spend your energy batting, not managing equipment.
             </p>
           </div>
 
@@ -290,7 +290,7 @@ export default function BattingLabPage() {
           </div>
 
           <p className="text-center text-sm text-gray-500 mt-6">
-            Free over: weekday off-peak only (Mon–Fri 10:00 AM – 4:00 PM), one claim per mobile
+            Free over: weekday off-peak only (Mon–Fri 10:00 AM - 4:00 PM), one claim per mobile
             number, subject to slot availability.
           </p>
         </div>
