@@ -193,7 +193,7 @@ export function BadmintonCoachingPricing() {
       <div className="text-center mb-10 sm:mb-12 max-w-2xl mx-auto">
         <Badge className="mb-4 bg-gradient-to-r from-[#f39318] to-[#FF5500] text-white border-0">
           <Sparkles className="w-3.5 h-3.5 mr-1.5" />
-          K9 Coaching Programs
+          Coaching Programs
         </Badge>
         <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
           Badminton Coaching{" "}
@@ -228,7 +228,7 @@ export function BadmintonCoachingPricing() {
           </Button>
         </Link>
         <p className="text-sm text-gray-500 text-center sm:text-left max-w-xs">
-          Trial assessment & batch placement handled by the K9 team at reception.
+          Trial assessment & batch placement available at reception.
         </p>
       </motion.div>
     </div>

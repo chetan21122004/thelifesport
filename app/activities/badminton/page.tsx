@@ -300,71 +300,8 @@ export default function BadmintonCourtPage() {
         </div>
       </section>
 
-      {/* K9 Badminton World Partnership Section */}
-      <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-white">
+      <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-gradient-to-b from-white to-gray-50">
         <div className="container mx-auto max-w-6xl">
-          <div className="text-center mb-12 sm:mb-16">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 px-4">
-              Powered by
-              <span className="bg-gradient-to-r from-[#f39318] to-[#FF5500] bg-clip-text text-transparent"> K9 Badminton World</span>
-            </h2>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto px-4">
-              "Igniting Passion, Building Champions" - Experience elite badminton training with our trusted partner
-            </p>
-          </div>
-
-          <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center mb-12 sm:mb-16">
-            <div className="space-y-6">
-              <div className="bg-gradient-to-br from-gray-50 to-white rounded-2xl shadow-lg p-8 border border-gray-200">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-full flex items-center justify-center">
-                    <Trophy className="w-8 h-8 text-white" />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-bold text-gray-900">K9 Badminton World</h3>
-                    <p className="text-gray-600">Where Passion Meets Precision</p>
-                  </div>
-                </div>
-                
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3">
-                    <Award className="w-5 h-5 text-[#f39318]" />
-                    <p className="text-gray-700"><span className="font-medium">Chief Coach:</span> Krantivir</p>
-                  </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#f39318]" />
-                    <p className="text-gray-700">Olympic Gold Quest (OGQ) Certified - Level 1 & 2</p>
-                  </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#f39318]" />
-                    <p className="text-gray-700">BWF Level 1 Certified Coach</p>
-                  </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#f39318]" />
-                    <p className="text-gray-700">International Player with India Rankings</p>
-                  </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-[#f39318]" />
-                    <p className="text-gray-700">5+ Years Experience Under Olympian</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="relative">
-              <div className="absolute -inset-2 sm:-inset-4 bg-gradient-to-r from-[#f39318] to-[#FF5500] rounded-2xl blur opacity-20"></div>
-              <img
-                src="/images/badminton_plyr1.jpg"
-                alt="K9 Badminton World training"
-                className="relative rounded-2xl shadow-2xl w-full h-64 sm:h-80 object-cover"
-              />
-            </div>
-          </div>
-
           <BadmintonCoachingPricing />
         </div>
       </section>
