@@ -51,7 +51,7 @@ const coachingPrivileges = [
   {
     title: "Badminton Coaching",
     desc: "Beginner to advanced skill development with structured batches.",
-    href: "/activities/badminton",
+    href: "/activities/badminton-coaching-for-kids",
   },
   {
     title: "Gymnastics Coaching",
@@ -195,6 +195,43 @@ export function CorporateWellnessProgram() {
             Whether employees want an energizing post-work game or structured sports training for their children,
             our multi-sport facility brings fitness, stress relief, and community under one roof.
           </p>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 bg-gray-50 border-y border-gray-200">
+        <div className="container max-w-4xl mx-auto overflow-x-auto">
+          <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">
+            Corporate Wellness &amp; Family Program — Benefit at a Glance
+          </h2>
+          <table className="w-full text-sm border border-gray-200 bg-white rounded-lg overflow-hidden">
+            <thead>
+              <tr className="bg-gray-900 text-white">
+                <th className="text-left p-3 font-semibold">Benefit</th>
+                <th className="text-left p-3 font-semibold">6% discount applies to</th>
+                <th className="text-left p-3 font-semibold">Who can use it</th>
+              </tr>
+            </thead>
+            <tbody className="text-gray-700">
+              <tr className="border-t border-gray-200">
+                <td className="p-3 font-medium">Court &amp; net bookings</td>
+                <td className="p-3">
+                  Badminton, Padel, Pickleball, Table Tennis, cricket nets &amp; The Batting Lab
+                </td>
+                <td className="p-3">Verified employees (partner companies)</td>
+              </tr>
+              <tr className="border-t border-gray-200 bg-gray-50/80">
+                <td className="p-3 font-medium">Sports coaching</td>
+                <td className="p-3">Kids&apos; badminton coaching, gymnastics batches</td>
+                <td className="p-3">Employee, spouse &amp; children with valid corporate ID</td>
+              </tr>
+              <tr className="border-t border-gray-200">
+                <td className="p-3 font-medium">Cost to company</td>
+                <td className="p-3" colSpan={2}>
+                  ₹0 — employees pay only their discounted slot; HR shares the program flyer
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 

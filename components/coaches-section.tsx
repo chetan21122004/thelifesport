@@ -10,12 +10,12 @@ import { Award, Trophy, Star, User } from "lucide-react"
 // Sample coach data - replace with actual data
 const coaches = [
   {
-    name: "Krantivir",
-    specialization: "Badminton",
+    name: "Badminton Coach",
+    specialization: "Kids' Badminton",
     photo: "/images/badminton_plyr1.jpg",
-    achievements: ["BWF Certified", "Olympic Level Coach", "National Player"],
-    experience: "15+ Years",
-    description: "Expert badminton coach with international experience and BWF certification."
+    achievements: ["Certified coaching", "Structured batches", "Six indoor courts"],
+    experience: "Campus program",
+    description: "Certified coaches helping children build technique and confidence on BWF-approved courts."
   },
   {
     name: "Expert Coach",

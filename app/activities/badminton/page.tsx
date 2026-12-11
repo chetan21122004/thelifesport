@@ -22,11 +22,6 @@ import {
   ArrowRight,
 } from "lucide-react"
 import { ActivityVideoSection } from "@/components/activity-video-section"
-import { CoachInfoCard } from "@/components/coach-info-card"
-import { LearningOutcomesSection } from "@/components/learning-outcomes-section"
-import { PricingScheduleTable } from "@/components/pricing-schedule-table"
-import { SkillLevelBadges } from "@/components/skill-level-badges"
-import { BadmintonCoachingPricing } from "@/components/badminton-coaching-pricing"
 
 export default function BadmintonCourtPage() {
   return (
@@ -51,7 +46,7 @@ export default function BadmintonCourtPage() {
                 className="bg-gradient-to-r from-[#f39318] to-[#FF5500] text-white border-none px-4 py-2"
               >
                 <Award className="w-4 h-4 mr-2" />
-                In Partnership with K9 Badminton World
+                The Life Sports · Baner
               </Badge>
 
               <div className="space-y-3 sm:space-y-4">
@@ -93,13 +88,14 @@ export default function BadmintonCourtPage() {
                     Book Court Online
                   </Button>
                 </a>
-                <Link href="/contact">
+                <Link href="/activities/badminton-coaching-for-kids" className="w-full sm:w-auto">
                   <Button
                     size="lg"
-                    className="w-full sm:w-auto bg-gradient-to-r from-[#f39318] to-[#FF5500] hover:from-[#e8840f] hover:to-[#e54d00] text-lg px-8 py-6 shadow-xl hover:shadow-2xl transition-all"
+                    variant="outline"
+                    className="w-full sm:w-auto border-2 border-white text-white bg-white/10 hover:bg-white hover:text-gray-900 text-lg px-8 py-6 shadow-xl transition-all"
                   >
-                    <Phone className="w-5 h-5 mr-2" />
-                    Call Now
+                    <Users className="w-5 h-5 mr-2" />
+                    Kids&apos; Badminton Coaching
                   </Button>
                 </Link>
               </div>
@@ -123,91 +119,6 @@ export default function BadmintonCourtPage() {
    
 
     
-
-      {/* Learning Outcomes Section */}
-      <LearningOutcomesSection
-        title="What You'll Learn in Your First Month"
-        activityName="Badminton"
-        outcomes={[
-          {
-            title: "Basic Grip & Stance",
-            description: "Master the fundamental grip techniques and proper court positioning"
-          },
-          {
-            title: "Serve Techniques",
-            description: "Learn high serve, low serve, and flick serve with proper form"
-          },
-          {
-            title: "Footwork Fundamentals",
-            description: "Develop agility and court movement patterns essential for badminton"
-          },
-          {
-            title: "Basic Strokes",
-            description: "Practice clear, drop, and smash shots with correct technique"
-          },
-          {
-            title: "Court Awareness",
-            description: "Understand court positioning and strategic play basics"
-          },
-          {
-            title: "Match Play Basics",
-            description: "Learn scoring rules and basic match strategies"
-          }
-        ]}
-      />
-
-      {/* Pricing & Schedule Section */}
-      <PricingScheduleTable
-        activityName="Badminton"
-        pricingTiers={[
-          {
-            name: "Beginner",
-            price: "₹2,500",
-            duration: "month",
-            features: [
-              "8 sessions per month",
-              "Basic technique training",
-              "Group coaching",
-              "Court access during class"
-            ]
-          },
-          {
-            name: "Intermediate",
-            price: "₹3,500",
-            duration: "month",
-            features: [
-              "12 sessions per month",
-              "Advanced technique training",
-              "Small group coaching",
-              "Court access during class",
-              "Progress tracking"
-            ],
-            popular: true
-          },
-          {
-            name: "Advanced",
-            price: "₹5,000",
-            duration: "month",
-            features: [
-              "16 sessions per month",
-              "Professional level training",
-              "Individual attention",
-              "Court access during class",
-              "Tournament preparation",
-              "Fitness training"
-            ]
-          }
-        ]}
-        schedule={[
-          { day: "Monday", time: "6:00 AM - 8:00 AM", level: "Beginner", coach: "Krantivir" },
-          { day: "Monday", time: "5:00 PM - 7:00 PM", level: "Intermediate", coach: "Krantivir" },
-          { day: "Wednesday", time: "6:00 AM - 8:00 AM", level: "Advanced", coach: "Krantivir" },
-          { day: "Wednesday", time: "5:00 PM - 7:00 PM", level: "Beginner", coach: "Krantivir" },
-          { day: "Friday", time: "6:00 AM - 8:00 AM", level: "Intermediate", coach: "Krantivir" },
-          { day: "Saturday", time: "8:00 AM - 10:00 AM", level: "Kids", coach: "Krantivir" },
-          { day: "Sunday", time: "8:00 AM - 10:00 AM", level: "Family", coach: "Krantivir" }
-        ]}
-      />
 
       {/* Key Features Section */}
       <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-gradient-to-b from-gray-50 to-white">
@@ -297,12 +208,6 @@ export default function BadmintonCourtPage() {
               </CardContent>
             </Card>
           </div>
-        </div>
-      </section>
-
-      <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-gradient-to-b from-white to-gray-50">
-        <div className="container mx-auto max-w-6xl">
-          <BadmintonCoachingPricing />
         </div>
       </section>
 

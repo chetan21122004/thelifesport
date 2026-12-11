@@ -8,7 +8,7 @@ const quickLinks = [
   { name: "ABOUT US", href: "/#about" },
   { name: "CORPORATE EVENTS", href: "/#corporate-events" },
   { name: "CORP WELLNESS PROGRAM", href: "/corporate-events#corp-wellness" },
-  { name: "RENT A STUDIO", href: "/rent-a-studio" },
+  { name: "RHYTHM STUDIO", href: "/rent-a-studio" },
   { name: "TESTIMONIALS", href: "/#testimonials" },
   { name: "MEDIA", href: "/media" },
   { name: "CONTACT", href: "/contact" },
@@ -16,14 +16,14 @@ const quickLinks = [
 ]
 
 const activities = [
-  { name: "Badminton Coaching - K9 World Collaboration", href: "/activities/badminton", popular: true },
+  { name: "Kids' Badminton Coaching", href: "/activities/badminton-coaching-for-kids", popular: true },
   { name: "Gymnastics Coaching", href: "/activities/gymnastics", popular: true },
   { name: "Table Tennis", href: "/activities/table-tennis", popular: false },
-  { name: "Dance Classes", href: "/activities/dance", popular: false },
+  { name: "Dance & Kids' Movement", href: "/activities/dance", popular: false },
+  { name: "Kids' Badminton Coaching", href: "/activities/badminton-coaching-for-kids", popular: true },
   { name: "The Batting Lab - Solo Cricket Net", href: "/activities/batting-lab", popular: true },
   { name: "Padel Court - Baner", href: "/activities/padel", popular: true },
   { name: "Pickle Ball Courts", href: "/activities/pickle-ball", popular: true },
-  { name: "Mini Pro Turf", href: "/activities/mini-pro-turf", popular: false },
   { name: "Boxing - Fittera Collaboration", href: "/activities/boxing", popular: true },
 ]
 

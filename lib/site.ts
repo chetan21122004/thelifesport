@@ -6,6 +6,20 @@ export function whatsAppUrl(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
 }
 
+export const WHATSAPP_SECONDARY_DISPLAY = "+91 99220 84730"
+export const WHATSAPP_SECONDARY_NUMBER = "919922084730"
+
+export const whatsAppMessages = {
+  kidsBadmintonTrial:
+    "Hi, I'd like to ask about a kids' badminton trial at The Life Sports, Baner. Child's age: \nPreferred days: ",
+  danceClasses:
+    "Hi, I'd like to ask about current dance/music/movement batches at Rhythm Studio, The Life Sports.",
+  rhythmStudio:
+    "Hi, I'd like to check Rhythm Studio availability and rates at The Life Sports. Activity: \nDate/time: \nGroup size: ",
+  rhythmStudioVisit:
+    "Hi, I'd like to arrange a walkthrough of Rhythm Studio at The Life Sports.",
+}
+
 export const SITE_LOCATION = {
   name: "The Life Sports",
   area: "Baner–Someshwarwadi",

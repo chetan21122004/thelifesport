@@ -9,9 +9,9 @@ import { Button } from "@/components/ui/button"
 const banners = [
   {
     id: 1,
-    title: "Get 5% OFF - Post Google Review",
-    description: "Share your experience and get 5% discount on your next booking",
-    cta: "Post Review",
+    title: "Share Your Experience on Google",
+    description: "Help other families in Baner discover courts, coaching and Rhythm Studio at The Life Sports",
+    cta: "Leave a Review",
     link: "https://share.google/769YQKGrvx9c1GG5P",
     bgColor: "from-[#f39318] to-[#FF5500]",
     textColor: "text-white"

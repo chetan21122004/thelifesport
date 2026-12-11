@@ -37,6 +37,21 @@ const nextConfig = {
         destination: '/corporate-events',
         permanent: true,
       },
+      {
+        source: '/activities/mini-pro-turf',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/rhythm-studio-pune',
+        destination: '/rent-a-studio',
+        permanent: true,
+      },
+      {
+        source: '/activities/dance-and-performing-arts',
+        destination: '/activities/dance',
+        permanent: true,
+      },
     ]
   },
 }
