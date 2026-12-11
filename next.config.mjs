@@ -32,6 +32,11 @@ const nextConfig = {
         destination: '/activities/padel',
         permanent: true,
       },
+      {
+        source: '/corporate-wellness-family-program',
+        destination: '/corporate-events',
+        permanent: true,
+      },
     ]
   },
 }

@@ -29,7 +29,8 @@ const features = [
   {
     icon: Target,
     title: "Wellness Programs",
-    description: "Comprehensive wellness programs designed for corporate employees.",
+    description: "Zero-cost Corp Wellness & Family Program—6% off courts and coaching for employees and families.",
+    href: "/corporate-events#corp-wellness",
   },
 ]
 
@@ -130,7 +131,8 @@ Day: ${formData.day}`
             </div>
           
           <p className="max-w-2xl mx-auto text-gray-600 text-lg">
-            Transform your corporate events into memorable experiences with our state-of-the-art facilities and professional organization.
+            Offer your team a zero-cost wellness perk with 6% discounts in Baner—or host unforgettable
+            tournaments and team-building days at our multi-sport facility.
           </p>
         </motion.div>
 
@@ -142,14 +144,7 @@ Day: ${formData.day}`
         >
           {features.map((feature, index) => {
             const Icon = feature.icon
-            return (
-              <motion.div 
-                key={index} 
-                variants={fadeInUp}
-                whileHover={{ y: -10 }}
-                transition={{ type: "spring", stiffness: 300 }}
-                className="h-full"
-              >
+            const cardInner = (
                 <Card className="text-center hover:shadow-xl transition-all duration-300 border border-gray-100 overflow-hidden rounded-xl bg-white h-full group">
                   <CardContent className="pt-8 pb-6 px-6 relative h-full flex flex-col">
                     <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#f39318] to-[#FF5500] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
@@ -169,6 +164,22 @@ Day: ${formData.day}`
                    
                   </CardContent>
                 </Card>
+            )
+            return (
+              <motion.div 
+                key={index} 
+                variants={fadeInUp}
+                whileHover={{ y: -10 }}
+                transition={{ type: "spring", stiffness: 300 }}
+                className="h-full"
+              >
+                {"href" in feature && feature.href ? (
+                  <Link href={feature.href} className="block h-full">
+                    {cardInner}
+                  </Link>
+                ) : (
+                  cardInner
+                )}
               </motion.div>
             )
           })}
@@ -239,13 +250,20 @@ Day: ${formData.day}`
               ))}
             </motion.ul>
             <motion.div 
-              className="mt-10"
+              className="mt-10 flex flex-col sm:flex-row gap-4"
               variants={fadeInUp}
-              whileHover={{ scale: 1.05 }}
             >
+              <Link href="/corporate-events#corp-wellness">
+                <Button
+                  className="bg-gradient-to-r from-[#f39318] to-[#FF5500] hover:opacity-90 text-white shadow-lg px-8 py-6 text-base md:text-lg rounded-xl w-full sm:w-auto"
+                >
+                  Partner With Us
+                </Button>
+              </Link>
               <Button 
+                variant="outline"
                 onClick={() => setIsFormOpen(true)}
-                className="bg-gradient-to-r from-[#f39318] to-[#FF5500] hover:opacity-90 text-white transition-all duration-300 hover:scale-105 shadow-lg px-8 py-6 text-base md:text-lg rounded-xl"
+                className="border-2 border-[#f39318] text-[#f39318] hover:bg-orange-50 px-8 py-6 text-base md:text-lg rounded-xl w-full sm:w-auto"
               >
                 Enquire About Corporate Events
               </Button>

@@ -27,10 +27,10 @@ const banners = [
   },
   {
     id: 3,
-    title: "Corporate Events & Tournaments Available",
-    description: "Host your next corporate event or tournament at our world-class facility",
-    cta: "Learn More",
-    link: "/corporate-events",
+    title: "Corp Wellness & Family Program",
+    description: "Zero cost to your company—employees get 6% off courts, Padel, TT, Solo Cricket & family coaching in Baner",
+    cta: "Partner With Us",
+    link: "/corporate-events#corp-wellness",
     bgColor: "from-green-600 to-teal-600",
     textColor: "text-white"
   },

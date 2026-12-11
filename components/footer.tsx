@@ -7,6 +7,7 @@ const quickLinks = [
   { name: "HOME", href: "/" },
   { name: "ABOUT US", href: "/#about" },
   { name: "CORPORATE EVENTS", href: "/#corporate-events" },
+  { name: "CORP WELLNESS PROGRAM", href: "/corporate-events#corp-wellness" },
   { name: "RENT A STUDIO", href: "/rent-a-studio" },
   { name: "TESTIMONIALS", href: "/#testimonials" },
   { name: "MEDIA", href: "/media" },

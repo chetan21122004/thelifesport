@@ -2,80 +2,37 @@
 
 import Link from "next/link"
 import { motion } from "framer-motion"
-import Image from "next/image"
+import { CorporateWellnessProgram } from "@/components/corporate-wellness-program"
 import { EventPackagesSection } from "@/components/event-packages-section"
 import { CorporateGallerySection } from "@/components/corporate-gallery-section"
 import { ClientLogosSection } from "@/components/client-logos-section"
 
-const fadeInUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] }
-  }
-}
-
 export default function CorporateEventsPage() {
   return (
     <div className="min-h-screen bg-white">
-      {/* Hero Section */}
-      <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/box-cricket.jpg"
-            alt="Corporate Events at The Life Sports"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/70"></div>
-        </div>
+      <CorporateWellnessProgram />
 
-        <div className="container relative z-10 mx-auto px-4 text-center">
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={fadeInUp}
-            className="max-w-4xl mx-auto"
-          >
-            <motion.div
-              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/20 px-5 py-2 backdrop-blur-sm mb-6"
-              variants={fadeInUp}
-            >
-              <span className="h-2 w-2 rounded-full bg-[#f39318] animate-pulse"></span>
-              <span className="text-sm font-medium text-white">Corporate Excellence</span>
-            </motion.div>
-            
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight">
-              Corporate Events & Team Building
-            </h1>
-            <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto leading-relaxed">
-              Host unforgettable corporate events, team building activities, and tournaments at Pune&apos;s premier
-              sports facility-including{" "}
-              <Link href="/activities/padel" className="underline text-white font-medium">
-                Padel
-              </Link>
-              , BWF Badminton,{" "}
-              <Link href="/activities/batting-lab" className="underline text-white font-medium">
-                cricket nets
-              </Link>
-              , and table tennis combos.
-            </p>
-          </motion.div>
+      <section
+        id="corporate-tournaments"
+        className="py-12 px-4 border-t border-gray-200 bg-gradient-to-b from-white to-gray-50"
+      >
+        <div className="container mx-auto max-w-4xl text-center mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+            Corporate Events &amp; Team Building
+          </h2>
+          <p className="text-gray-600 mt-3 text-lg">
+            Host tournaments, offsites, and custom sports days at our Baner facility.{" "}
+            <Link href="/contact" className="text-[#FF5500] font-medium underline">
+              Get a custom quote
+            </Link>
+          </p>
         </div>
       </section>
 
-      {/* Event Packages */}
       <EventPackagesSection />
-
-      {/* Corporate Gallery */}
       <CorporateGallerySection />
-
-      {/* Client Logos */}
       <ClientLogosSection />
 
-      {/* CTA Section */}
       <section className="py-20 md:py-24 bg-gradient-to-r from-[#f39318] to-[#FF5500]">
         <div className="container mx-auto px-4 text-center">
           <motion.div
@@ -109,4 +66,3 @@ export default function CorporateEventsPage() {
     </div>
   )
 }
-
